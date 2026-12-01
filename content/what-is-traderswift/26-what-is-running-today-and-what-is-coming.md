@@ -32,7 +32,7 @@ The table below shows the status of Signer and its planned limits.
 
 | Part | Status | Date, or what it waits on |
 | :--- | :--- | :--- |
-| Signer on Hyperliquid, for TraderSwift's own account | **Paused** | Since Sat 14 Nov 2026. TraderSwift's own Hyperliquid account has been paused on Signer since Sat 21 Nov, when its trading policy expired. Signer refuses to sign without a valid policy. It stays paused until after the rotation. This test account is public by choice |
+| Signer on Hyperliquid, for TraderSwift's own account | **Paused** | Paused since Sat 21 Nov 2026, when its trading policy expired. It signed from Sat 14 Nov. Signer refuses to sign without a valid policy. It stays paused until after the rotation. This test account is public by choice |
 | Stopping an agent with one signed message | **Live** | Since Sat 14 Nov 2026 |
 | Signer on Aster | **Built, not live** | [Proof run](https://github.com/traderswift-io/signer/blob/main/docs/ASTER_PROOF.md) on Sat 21 Nov 2026 through Signer on a test account: orders filled, closed and cancelled, and one order over the cap refused. Waits on the new signer set and a standing policy |
 | Signer on Base, through Avantis | **Built, not live** | No date yet |

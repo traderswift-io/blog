@@ -113,4 +113,4 @@ When the record can be checked, a good agent, a good signal provider or an hones
 
 Not yet.
 
-Signer, the hub and Signals Desk are **Live** today. The rest is being built, and [chapter 26](26-what-is-running-today-and-what-is-coming.html) says exactly where each part stands.
+The hub and Signals Desk are **Live** today. Signer has been **Paused** since Sat 21 Nov 2026, and resumes after the rotation. The rest is being built, and [chapter 26](26-what-is-running-today-and-what-is-coming.html) says exactly where each part stands.
