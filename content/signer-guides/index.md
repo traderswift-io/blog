@@ -16,7 +16,9 @@ Those limits are called a policy. We explain each of these words as we go.
 Signer is open source. You can launch your own Signer chain, on its own, without connecting to us.
 
 ::: notice
-**Signer is live on Hyperliquid for TraderSwift's own test account only. It pauses today, Sat 21 Nov, for the signer rotation.**
+**Signer is live on Hyperliquid for TraderSwift's own test account only.**
+
+TraderSwift's own Hyperliquid account has been paused on Signer since Sat 21 Nov, when its trading policy expired. Signer refuses to sign without a valid policy. It stays paused until after the rotation.
 
 These are our target dates. If a date slips, this box changes the same day, with the new date and the reason.
 

@@ -72,6 +72,6 @@ Until recovery is built, do not keep anything in the phone store that you cannot
 ## What is live?
 
 - **Built, not live** – the encrypted store on your phone, and the choice screen. Both were merged on Wed 18 Nov 2026, and neither has been used on a real phone yet.
-- **Built, not live** – grants and daily fingerprints, part of the two chains in [chapter 16](16-what-are-ledger-and-vault.html) that run since Thu 19 Nov 2026. Nothing writes daily fingerprints yet; the first writer, on the ledger chain, has a target of Mon 23 Nov 2026.
+- **Built, not live** – grants and daily fingerprints, part of the two chains in [chapter 16](16-what-are-ledger-and-vault.html) that run since Thu 19 Nov 2026. Nothing writes daily fingerprints yet. The first daily fingerprint comes the day the to-do app opens to the public. That waits on one DNS change, so there is no date yet.
 - **Planned** – Phone + Base, and Phone + TraderSwift Storage.
 - **Planned** – recovery by printed code and spare device.
