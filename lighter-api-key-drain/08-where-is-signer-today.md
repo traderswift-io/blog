@@ -25,7 +25,7 @@ The record is public in the [`signer-1-launch`](https://github.com/traderswift-i
 
 These are target dates. If one slips, the [Signer how-tos](../signer-guides/index.html) say so the same day, with the new date and the reason.
 
-- **Rotation of the signers, with Policy v2**: built and tested; waits on one signing moment, no date set.
+- **Rotation of the signers, with Policy v2**: built, and tested with stand-in parts. A last round of fixes is due Thu 3 Dec, then it waits on one signing session. No date set.
 - **Aster**: a proof run through Signer on Sat 21 Nov 2026, on a test account. Not yet live: it waits on the new signer set and a standing policy.
 - **Base (Avantis)**: no date yet.
 - **Your own Hyperliquid account**: after the signer rotation, no date set. You sign the setup in your own wallet, and we never see or hold your keys.
@@ -36,7 +36,7 @@ This is how your own account works on Signer, from the rotation, which has no da
 
 Your trading account address and the contents of your orders never appear on signer-1 in readable form. The chain holds only fingerprints of them, which the signers check, and only the signers can open the details.
 
-What the chain does show is that a policy exists, its markets, size limits and expiry, and when each request was signed or refused. So anyone can confirm the rules were followed.
+The chain shows your policy and all its limits, your owner wallet and agent addresses, and when each request was signed or refused. So anyone can confirm the rules were followed. We recommend a fresh owner wallet for each trading account.
 
 In the next release, your markets and limits are kept private the same way.
 
