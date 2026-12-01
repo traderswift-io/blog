@@ -33,7 +33,7 @@ You write down what your agent may trade, and every order is checked against tho
 
 This helps you because a bot that is broken into can still trade only inside your limits. Signer never signs a transfer or a withdrawal.
 
-[Chapter 09](09-how-does-an-order-get-signed-and-how-do-i-stop-it.html) explains how. **Live** on our own account since Sat 14 Nov 2026.
+[Chapter 09](09-how-does-an-order-get-signed-and-how-do-i-stop-it.html) explains how. **Live** on `signer-1` since Sat 14 Nov 2026. Our own account has been paused since Sat 21 Nov.
 
 ### Would I know if someone tried to break in?
 

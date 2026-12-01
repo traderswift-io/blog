@@ -14,7 +14,7 @@ What fits is a split: the resting orders go through a key that can only rest, an
 
 That gives two delegate keys, each with its own policy on chain.
 
-Several delegates, each with its own caps, is live today.
+Several delegates, each with its own caps, is live on `signer-1` today. Signer does not run on Lighter yet.
 
 ## What does a signer check?
 

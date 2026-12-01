@@ -26,9 +26,11 @@ Each share below is of what the attacker asked to withdraw from that account: 10
 
 | Policy fields in force | Largest tested value moved to the attacker | Share of the withdrawal from that account |
 |---|---|---|
-| Live today: markets, size caps, owner revoke | All of it: about $10.39M and $5.10M | About 100% |
+| On `signer-1` today: markets, size caps, owner revoke | All of it: about $10.39M and $5.10M | About 100% |
 | Plus post-only and notional caps | $34,000 to $911,000 | 0.7% to 8.8% |
 | Plus the price band and the rate limit | $16,000 to $97,000 | 0.3% to 0.9% |
+
+Signer does not run on Lighter yet.
 
 The middle row assumes the attacker sends 10 orders a second. It grows with speed: at 100 a second, one policy reached about $9.64M.
 

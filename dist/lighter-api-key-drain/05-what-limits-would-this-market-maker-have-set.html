@@ -21,7 +21,7 @@
 <p>So a simple &quot;never cross the spread&quot; rule would not fit them.</p>
 <p>What fits is a split: the resting orders go through a key that can only rest, and the taking goes through a second key with its own, tighter limits.</p>
 <p>That gives two delegate keys, each with its own policy on chain.</p>
-<p>Several delegates, each with its own caps, is live today.</p>
+<p>Several delegates, each with its own caps, is live on <code>signer-1</code> today. Signer does not run on Lighter yet.</p>
 <h2 id="what-does-a-signer-check">What does a signer check?</h2>
 <p>A signer checks what the order itself shows: its market, its size and its price.</p>
 <p>A signer never sees fills, so position and drawdown limits run in the owner&#x27;s own risk monitor. When a limit is hit, the monitor revokes the policy on chain, and the revoke is the hard stop (<a href="../signer-guides/05-how-do-i-stop-an-agent-fast.html">how a revoke works</a>).</p>
