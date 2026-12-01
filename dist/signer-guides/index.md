@@ -23,7 +23,7 @@ These are our target dates. If a date slips, this box changes the same day, with
 
 - **Rotation of the signers**, with Policy v2: built and tested; waits on one signing moment, no date set.
 - **Aster**: proof run Sat 21 Nov 2026 through Signer on a test account (orders filled, closed and cancelled; one order over the cap refused). Not yet live: it waits on the new signer set and a standing policy.
-- **Base (Avantis)**: no date yet. Waits on its code passing its checks, on confirming the venue's minimum order size, and on funding.
+- **Base (Avantis)**: built on a branch and passing its own checks, but not yet added to a release. It then waits on confirming the venue's minimum order size and on funding a test account. No date.
 - **Your own Hyperliquid account**: after the signer rotation, no date set. You sign the setup in your own wallet, and we never see or hold your keys.
 
 Your own account waits on three things:
