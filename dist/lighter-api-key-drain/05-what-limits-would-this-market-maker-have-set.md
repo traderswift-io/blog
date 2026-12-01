@@ -42,7 +42,7 @@ The fields marked "After the rotation" are in Policy v2, which is **Built, not l
 | Max notional per order and per day, at the order's own limit price (new risk only; close-only exempt) | From its history | Low | After the rotation, no date set |
 | Max position per market | From its history | Low | Owner's risk monitor; the revoke is the hard stop |
 | Daily drawdown limit | Set | Set | Owner's risk monitor; the revoke is the hard stop |
-| Max leverage | Set | Set | From about Thu 26 Nov 2026 |
+| Max leverage | Set | Set | Live since Wed 25 Nov 2026, when `signer-1` reached block 950000. It applies to every policy set from then on. None has been set since, because our own account is paused. |
 | Price band: how far the limit price may sit from the mark price, in bps, on every order, close-only included | Just above its own historical crossing | Just above its own historical crossing | After the rotation, no date set |
 | Max orders signed per second | From its peak | From its peak | After the rotation, no date set |
 

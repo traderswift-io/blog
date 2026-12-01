@@ -24,7 +24,7 @@
 <h2 id="what-fields-does-a-policy-have-today">What fields does a policy have today?</h2>
 <p>These fields are <strong>Live</strong>, taken from the chain code:</p>
 <ul><li><strong>`venues`</strong>: which venues the delegate may trade. It cannot be empty.</li><li><strong>`vault_address`</strong>: the sub-account the policy is pinned to, and a signer refuses an order for any other. &quot;Vault address&quot; is Hyperliquid&#x27;s name for a sub-account, not TraderSwift Vault.</li><li><strong>`asset_caps`</strong>: the assets the delegate may trade, each with a <code>max_order_size</code> and a <code>max_daily_size</code>. It cannot be empty.</li><li><strong>`expires_at`</strong>: when the policy ends, in unix seconds.</li><li><strong>`revoked`</strong>: set when the owner revokes it.</li></ul>
-<p><strong>Built, not live: max leverage.</strong> It is in the code, and it switches on by itself at a set block of the chain, about Thu 26 Nov 2026.</p>
+<p><strong>Max leverage.</strong> Live since Wed 25 Nov 2026, when <code>signer-1</code> reached block 950000. It applies to every policy set from then on. None has been set since, because our own account is paused.</p>
 <p>The chain refuses a policy where <code>max_order_size</code> is above <code>max_daily_size</code>. It also refuses an empty list and a repeated asset.</p>
 <h2 id="how-do-the-size-caps-work">How do the size caps work?</h2>
 <p>Caps are sizes, per asset, per delegate, per UTC day. They bound how much, not at what price.</p>

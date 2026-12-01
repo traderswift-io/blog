@@ -37,7 +37,7 @@ The table below shows the status of Signer and its planned limits.
 | Signer on Aster | **Built, not live** | [Proof run](https://github.com/traderswift-io/signer/blob/main/docs/ASTER_PROOF.md) on Sat 21 Nov 2026 through Signer on a test account: orders filled, closed and cancelled, and one order over the cap refused. Waits on the new signer set and a standing policy |
 | Signer on Base, through Avantis | **Built, not live** | No date yet |
 | New limits: a price band, a cap on how often orders go out, and caps on order value | **Built, not live** | Switches on after the signer rotation, no date set |
-| A cap on leverage | **Built, not live** | Switches on by itself at a set block, about Thu 26 Nov 2026 |
+| A cap on leverage | **Live** | Live since Wed 25 Nov 2026, when `signer-1` reached block 950000. It applies to every policy set from then on. None has been set since, because our own account is paused. |
 | Signer for your own Hyperliquid account | **Built, not live** | After the signer rotation, no date set |
 | Your markets and limits kept private, the same way as your account and orders | **Planned** | The next release |
 | Holding your own key shares, and a private network on devices at home | **Planned** | |
