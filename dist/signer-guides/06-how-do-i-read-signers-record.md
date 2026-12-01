@@ -33,7 +33,7 @@ Your trading account address and the contents of your orders never appear on `si
 
 The chain holds only fingerprints of them, which the signers check, and only the signers can open the details.
 
-What the chain does show is that a policy exists, its markets, size limits and expiry, and when each request was signed or refused, so anyone can confirm the rules were followed.
+The chain shows your policy and all its limits, your owner wallet and agent addresses, and when each request was signed or refused, so anyone can confirm the rules were followed. We recommend a fresh owner wallet for each trading account.
 
 In the next release, your markets and limits are kept private the same way.
 

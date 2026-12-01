@@ -41,7 +41,7 @@ The Bus, TraderSwift AI, its compute and founder subnets are **Planned**. [Chapt
 
 Your trading account address and the contents of your orders never appear on the chain in readable form.
 
-The chain does show that your policy exists, with its markets, size limits and expiry, and when each request was signed or refused. That is how anyone can confirm the rules were followed.
+The chain shows your policy and all its limits, your owner wallet and agent addresses, and when each request was signed or refused. That is how anyone can confirm the rules were followed. We recommend a fresh owner wallet for each trading account.
 
 In the next release, your markets and limits are kept private the same way. [Chapter 11](11-what-can-other-people-see-on-the-chain.html) explains all of it.
 

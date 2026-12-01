@@ -22,7 +22,7 @@ Signer refuses to sign without a valid policy.
 
 These are our target dates. If a date slips, this box changes the same day, with the new date and the reason.
 
-- **Rotation of the signers**, with Policy v2: built and tested; waits on one signing moment, no date set.
+- **Rotation of the signers**, with Policy v2: built, and tested with stand-in parts. A last round of fixes is due Thu 3 Dec, then it waits on one signing session. No date set.
 - **Aster**: proof run Sat 21 Nov 2026 through Signer on a test account (orders filled, closed and cancelled; one order over the cap refused). Not yet live: it waits on the new signer set and a standing policy.
 - **Base (Avantis)**: built on a branch and passing its own checks, but not yet added to a release. It then waits on confirming the venue's minimum order size and on funding a test account. No date.
 - **Your own Hyperliquid account**: after the signer rotation, no date set. You sign the setup in your own wallet, and we never see or hold your keys.
@@ -33,7 +33,7 @@ Your own account waits on three things:
 - a live test on a second account;
 - our decision on the security audit.
 
-From the rotation, which has no date set yet, your trading account address and your orders never appear on `signer-1` in readable form. The chain shows only that your policy exists, its markets, size limits and expiry, and when each request was signed or refused.
+From the rotation, which has no date set yet, your trading account address and your orders never appear on `signer-1` in readable form. The chain shows your policy and all its limits, your owner wallet and agent addresses, and when each request was signed or refused. We recommend a fresh owner wallet for each trading account.
 
 Our own test account is public by choice.
 

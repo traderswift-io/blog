@@ -8,7 +8,7 @@ Each part has a next step, with a date where we have one.
 
 ## What is next for Signer?
 
-- **No date set.** The next rotation, onto four machines of our own, with Policy v2. It is built and tested, and waits on one signing moment. Aster had a proof run through Signer on Sat 21 Nov 2026, on a test account, and is not yet live. Base has no date yet.
+- **No date set.** The next rotation, onto four machines of our own, with Policy v2. It is built, and tested with stand-in parts. A last round of fixes is due Thu 3 Dec, then it waits on one signing session. Aster had a proof run through Signer on Sat 21 Nov 2026, on a test account, and is not yet live. Base has no date yet.
 - **Policy v2.** New limits: a price band, so no order strays too far from the exchange's reference price, and a cap on how many orders a key can sign per second. It is **Built, not live** and in review.
 - **After the signer rotation, no date set.** Signer for your own Hyperliquid account. It waits on the rotation, a live test on a second account, and an audit decision by the owner.
 
