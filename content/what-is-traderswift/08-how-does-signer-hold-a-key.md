@@ -41,7 +41,7 @@ The [rotation update](../trading-key-rotation/index.html) explains how.
 
 ## Is it running?
 
-Signer has signed live orders on Hyperliquid since Sat 14 Nov 2026, on our own account with real money. **Live.**
+Signer signed live orders on Hyperliquid from Sat 14 Nov to Sat 21 Nov 2026, on our own account with real money. It is **Paused** until after the rotation.
 
 For your own Hyperliquid account, it is **Built, not live**. It can join after the signer rotation, with no date set, and it waits on three things:
 

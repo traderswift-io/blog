@@ -11,7 +11,7 @@ These are the reasons to wait.
 
 ## How long has it been running?
 
-Signer has signed live orders since Sat 14 Nov 2026.
+Signer first signed live orders on Sat 14 Nov 2026.
 
 That is days, not years. A system that handles money earns trust over time, and ours has not had that time yet.
 
@@ -25,7 +25,7 @@ If you need an outside review before you trust code with money, wait for one.
 
 ## Which venues are live?
 
-Today Signer is **Live** on Hyperliquid only, and only for TraderSwift's own account. TraderSwift's own Hyperliquid account has been paused on Signer since Sat 21 Nov, when its trading policy expired. Signer refuses to sign without a valid policy. It stays paused until after the rotation.
+Today Signer is **Paused** on Hyperliquid, its only venue. It ran for TraderSwift's own test account until Sat 21 Nov, when its trading policy expired, and resumes after the rotation.
 
 Your own Hyperliquid account can join Signer after the signer rotation, with no date set. Aster had a proof run on Sat 21 Nov 2026 but is not yet live, and Base has no date yet.
 

@@ -42,7 +42,7 @@ The table below lists each subnet and its current status.
 
 | Subnet | Its job | Status |
 | :--- | :--- | :--- |
-| `signer-1` | Holds trading limits, and signs orders inside them | **Live** on Hyperliquid since Sat 14 Nov 2026 |
+| `signer-1` | Holds trading limits, and signs orders inside them | **Paused** on Hyperliquid since Sat 21 Nov 2026. It signed there from Sat 14 Nov |
 | `storage-1` | Checks that storage providers still hold your scrambled files | **Built, not live** |
 | `ledger-1` | Where your tasks are kept, and who may read them | **Live** since Thu 19 Nov 2026; nothing writes to it yet |
 | `vault-1` | Where your notes and files are kept, and who may read them | **Live** since Thu 19 Nov 2026; nothing writes to it yet |
