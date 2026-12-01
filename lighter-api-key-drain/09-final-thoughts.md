@@ -14,7 +14,7 @@ A maker key that cannot cross the spread. A taker key that can, but only a littl
 
 Trading carries on as normal for everyone else.
 
-In our replay, the fields live today still let the attacker take almost everything they went for. With Policy v2 added, the most they moved was 0.3% to 0.9%.
+In our replay, the fields on `signer-1` today still let the attacker take almost everything they went for. With Policy v2 added, the most they moved was 0.3% to 0.9%.
 
 That is a limit, not a wall: the attacker can still trade at the edge of the band until the owner revokes.
 
