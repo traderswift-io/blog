@@ -55,7 +55,7 @@ The review layer uses the same record that Signer already keeps.
 
 ## What is live?
 
-- **Live** – Signer's record of each request, on Hyperliquid, since 14 Nov 2026.
+- **Paused** – Signer's record of each request on Hyperliquid, from 14 Nov to 21 Nov 2026.
 - **Planned** – the agentic review system.
 - **Built, not live** – the marketplace it will be used in.
 

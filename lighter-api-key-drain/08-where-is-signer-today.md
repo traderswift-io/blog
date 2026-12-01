@@ -1,12 +1,12 @@
 ---
 title: Where is Signer today?
-description: Live on Hyperliquid since 14 November 2026, on a small live account with real money.
+description: Paused on Hyperliquid since 21 November 2026. It ran from 14 November on a small live account with real money.
 order: 8
 ---
 
-Signer has been **Live** since Sat 14 Nov 2026.
+Signer is **Paused**. It ran from Sat 14 Nov to Sat 21 Nov 2026, and resumes after the rotation.
 
-It signs real orders with real money on Hyperliquid mainnet, on a small live account, and the launch test showed it works:
+It signed real orders with real money on Hyperliquid mainnet, on a small live account, and the launch test showed it works:
 
 - A buy at twice the order cap was refused before it reached the venue (`over_max_order_size`).
 - After the policy was revoked on chain, the next order was refused (`policy_revoked`).
@@ -18,7 +18,7 @@ The record is public in the [`signer-1-launch`](https://github.com/traderswift-i
 ## What can it not do yet?
 
 - It trades only TraderSwift's own test account.
-- It does not support Lighter. Hyperliquid is the one live venue.
+- It does not support Lighter. Hyperliquid is its one venue.
 - The price band, the rate limit, post-only and notional caps are in Policy v2, built and in review, not live.
 
 ## What comes next, and when?
