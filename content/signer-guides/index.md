@@ -22,7 +22,7 @@ Signer refuses to sign without a valid policy.
 
 These are our target dates. If a date slips, this box changes the same day, with the new date and the reason.
 
-- **Rotation of the signers**, with Policy v2: built, and tested with stand-in parts. A last round of fixes is due Thu 3 Dec, then it waits on one signing session. No date set.
+- **Rotation of the signers**, with Policy v2: a new set of signer machines is built and synced. Before they are sealed, each one runs the whole signing path with a throwaway key. The last code round was due Fri 4 Dec, then it waits on one signing session. No date set: the earliest is the weekend of 5 and 6 Dec.
 - **Aster**: proof run Sat 21 Nov 2026 through Signer on a test account (orders filled, closed and cancelled; one order over the cap refused). Not yet live: it waits on the new signer set and a standing policy.
 - **Base (Avantis)**: built on a branch and passing its own checks, but not yet added to a release. It then waits on confirming the venue's minimum order size and on funding a test account. No date.
 - **Your own Hyperliquid account**: after the signer rotation, no date set. You sign the setup in your own wallet, and we never see or hold your keys.

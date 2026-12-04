@@ -45,7 +45,7 @@ The table below shows the status of Signer and its planned limits.
 
 Signer for your own account waits on three steps:
 
-- the rotation, built and tested with stand-in parts, with a last round of fixes due Thu 3 Dec and then one signing session, no date set, when a new set of signers takes over and privacy for user accounts comes with it, so your trading account address and your orders never appear on the chain in readable form;
+- the rotation, on a new set of signer machines, built and synced, each running the whole signing path with a throwaway key before it is sealed, with the last code round due Fri 4 Dec and then one signing session, no date set (the earliest is the weekend of 5 and 6 Dec), when a new set of signers takes over and privacy for user accounts comes with it, so your trading account address and your orders never appear on the chain in readable form;
 - a live test on a second account;
 - our decision on an outside audit.
 
